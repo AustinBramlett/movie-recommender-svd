@@ -16,3 +16,6 @@ def bias_baseline(R):
     b_user = np.nan_to_num(b_user)
 
     return mu, b_user, b_item
+
+    def baseline(R):
+        return bias_baseline(R)

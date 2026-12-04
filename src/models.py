@@ -17,5 +17,5 @@ def bias_baseline(R):
 
     return mu, b_user, b_item
 
-    def baseline(R):
-        return bias_baseline(R)
+def baseline(R):
+    return bias_baseline(R)
